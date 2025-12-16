@@ -1,0 +1,36 @@
+.footer {
+    border-top: 1px solid #ffffff29;
+    padding: 50px 0;
+    background-color: #040404;
+    display: flex;
+    justify-content: space-between;
+}
+
+.footer h3 {
+    color: yellow;
+    font-size: 25px;
+    font-weight: 900;
+}
+
+.links ul {
+    display: flex;
+}
+
+.links ul li {
+    margin-right: 35px;
+}
+
+.links ul li a {
+    color: #818181;
+}
+
+@media(max-width: 991px) {
+    .footer {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .links ul li {
+        margin: 0 10px;
+    }
+}
